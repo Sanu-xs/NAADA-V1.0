@@ -1,16 +1,12 @@
 {
   "name": "NAADA Music",
   "short_name": "NAADA",
+  "description": "NAADA Music Streaming App",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#09090b",
   "theme_color": "#09090b",
   "icons": [
-    {
-      "src": "/logo.png",
-      "sizes": "192x192",
-      "type": "image/png"
-    },
     {
       "src": "/logo.png",
       "sizes": "512x512",
